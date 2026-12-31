@@ -1,3 +1,5 @@
+![EU Product Research — engineering portfolio](docs/portfolio-banner.svg)
+
 # EU Product Research — evidence-first evaluation prototype
 
 **Python · automated validation · evidence quality · GitHub Actions**
@@ -41,3 +43,6 @@ Only enable data sources where access and use are permitted. Fetched pages are n
 ## Scope and status
 
 The research specification targets 2,000 unique candidate families across 25+ problem domains and 60 criteria. These are **research targets**, not verified results. This repository is a research prototype; a persistent live collection and validated commercial findings are not claimed. No new deployment or spending is required to review the code.
+
+
+[Ali Sönmez — engineering portfolio](https://github.com/Alisnmez/Alisnmez)
